@@ -33,14 +33,38 @@ import footerBg from '../assets/images/footer-montagne-foret.webp';
         />
       </div>
 
-      <!-- Colonne droite : liens légaux -->
-      <div class="footer-links">
-        <a href="/mentions-legales">Mentions légales</a>
-        <a href="/politique-de-confidentialite">Politique de confidentialité</a>
-        <a href="/conditions-generales-de-vente">CGV</a>
+      <!-- Colonne droite : accompagnement -->
+      <div class="footer-accompagnement">
+        <p class="footer-accomp-title">Accompagnement</p>
+        <div class="footer-accomp-items">
+          <span class="footer-accomp-item">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+              <polyline points="9 22 9 12 15 12 15 22"></polyline>
+            </svg>
+            À Dijon
+          </span>
+          <span class="footer-accomp-item">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+              <line x1="8" y1="21" x2="16" y2="21"></line>
+              <line x1="12" y1="17" x2="12" y2="21"></line>
+            </svg>
+            À distance
+          </span>
+        </div>
       </div>
     </div>
 
+  </div>
+  <div class="footer-legal-bar">
+    <div class="footer-legal-links">
+      <a href="/mentions-legales">Mentions légales</a>
+      <span class="footer-legal-separator">|</span>
+      <a href="/politique-de-confidentialite">Politique de confidentialité</a>
+      <span class="footer-legal-separator">|</span>
+      <a href="/conditions-generales-de-vente">CGV</a>
+    </div>
   </div>
   <div class="footer-copyright-bar">
     <p class="footer-copyright">
@@ -117,6 +141,40 @@ import footerBg from '../assets/images/footer-montagne-foret.webp';
     text-align: center;
   }
 
+  .footer-legal-bar {
+    position: relative;
+    z-index: 2;
+    border-top: 1px solid rgba(192, 161, 88, 0.3);        /* === AJUSTE : trait séparateur === */
+    margin-top: 44px;                                      /* === AJUSTE : espace au-dessus du bandeau === */
+    margin-left: -24px;                                    /* === AJUSTE : débordement gauche === */
+    margin-right: -24px;                                   /* === AJUSTE : débordement droite === */
+    padding: 12px 24px;                                    /* === AJUSTE : padding bandeau === */
+  }
+
+  .footer-legal-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;                                             /* === AJUSTE : espace entre les liens === */
+    flex-wrap: wrap;
+  }
+
+  .footer-legal-links a {
+    font-size: 13px;                                       /* === AJUSTE : taille liens légaux === */
+    color: var(--color-gold);                              /* === AJUSTE : couleur liens légaux === */
+    text-decoration: none;
+    transition: var(--transition);
+  }
+
+  .footer-legal-links a:hover {
+    color: #d4be7a;                                        /* === AJUSTE : couleur hover liens légaux (or clair) === */
+  }
+
+  .footer-legal-separator {
+    color: rgba(255, 255, 255, 0.3);
+    font-size: 13px;
+  }
+
   /* Colonne milieu */
   .footer-center {
     text-align: center;
@@ -127,23 +185,40 @@ import footerBg from '../assets/images/footer-montagne-foret.webp';
     border-radius: 4px;
   }
 
-  /* Colonne droite */
-  .footer-links {
+  /* Colonne droite : accompagnement */
+  .footer-accompagnement {
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 8px;                                              /* === AJUSTE : espace entre les liens === */
   }
 
-  .footer-links a {
-    font-size: 14px;                                       /* === AJUSTE : taille texte liens === */
+  .footer-accomp-title {
+    font-size: 15px;                                       /* === AJUSTE : taille titre accompagnement === */
+    font-weight: 700;
+    color: var(--color-white);                              /* === AJUSTE : couleur titre accompagnement === */
+    margin-bottom: 8px;                                    /* === AJUSTE : espace titre → items === */
+    text-transform: uppercase;
+    letter-spacing: 1px;
+  }
+
+  .footer-accomp-items {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;                                              /* === AJUSTE : espace entre les 2 items === */
+  }
+
+  .footer-accomp-item {
+    display: flex;
+    align-items: center;
+    gap: 6px;                                              /* === AJUSTE : espace icône → texte === */
+    font-size: 13px;                                       /* === AJUSTE : taille texte item === */
     color: var(--color-white);
-    text-decoration: none;
-    transition: var(--transition);
   }
 
-  .footer-links a:hover {
-    color: var(--color-gold);
+  .footer-accomp-item svg {
+    flex-shrink: 0;
+    stroke: var(--color-gold);
   }
 
   /* Bande noire copyright */
@@ -151,7 +226,7 @@ import footerBg from '../assets/images/footer-montagne-foret.webp';
     position: relative;
     z-index: 2;
     background-color: rgba(0, 0, 0, 0.9);               /* === AJUSTE : opacité bande copyright === */
-    margin-top: 32px;                                    /* === AJUSTE : espace au-dessus de la bande === */
+    margin-top: -4px;                                     /* === AJUSTE : espace au-dessus de la bande === */
     margin-left: -24px;                                  /* === AJUSTE : débordement gauche de la bande === */
     margin-right: -24px;                                 /* === AJUSTE : débordement droite de la bande === */
     margin-bottom: -32px;                                /* === AJUSTE : débordement bas de la bande === */
@@ -177,7 +252,7 @@ import footerBg from '../assets/images/footer-montagne-foret.webp';
       justify-self: center;
     }
 
-    .footer-links {
+    .footer-accompagnement {
       align-items: center;
     }
   }

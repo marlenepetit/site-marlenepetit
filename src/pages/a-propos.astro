@@ -2,10 +2,11 @@
 import Layout from '../layouts/Layout.astro';
 import { Image } from 'astro:assets';
 import aboutImage from '../assets/images/marlene-petit-femme-sport-endurance.webp';
+import thinkImage from '../assets/images/marlene-petit-vision-performance-feminine.webp';
 import Timeline from '../components/Timeline.astro';
 ---
 
-<Layout title="À propos" description="Naturopathe Micronutritionniste - J'aide les femmes sportives d'endurance à reprendre leur juste place dans le sport.">
+<Layout title="Marlène Petit · Naturopathe et micronutritionniste pour femmes sportives" description="Ingénieure reconvertie en naturopathie et micronutrition, Marlène Petit accompagne les femmes sportives d'endurance pour performer durablement avec leur corps.">
 
   <!-- Page Header -->
   <section class="page-header">
@@ -20,7 +21,7 @@ import Timeline from '../components/Timeline.astro';
       <div class="mission-image">
         <Image
           src={aboutImage}
-          alt="Marlène Petit - Portrait"
+          alt="Marlène Petit, naturopathe et micronutritionniste spécialisée femmes sportives d'endurance"
           width={420}
           height={484}
           class="about-portrait"
@@ -68,7 +69,7 @@ import Timeline from '../components/Timeline.astro';
     </div>
     <div class="think-container">
       <div class="think-image">
-        <img src="/src/assets/images/marlene-petit-vision-performance-feminine.webp" alt="Marlène Petit — vision de la performance féminine" class="think-portrait" />
+        <Image src={thinkImage} alt="Marlène Petit, approche performance féminine en endurance" class="think-portrait" width={420} height={484} />
       </div>
       <div class="think-content">
         <div class="think-card">

@@ -2,61 +2,51 @@
 import Layout from '../layouts/Layout.astro';
 ---
 
-<Layout title="Contact" description="Contactez Marlène Petit - Naturopathe micronutritionniste à Dijon et en ligne. Consultation en cabinet ou à distance en visio.">
+<Layout title="Contact — naturopathe micronutritionniste en ligne et à Dijon | Marlène Petit" description="Naturopathe micronutritionniste en ligne et à Dijon. Vous avez une question sur l'accompagnement ? Contactez Marlène Petit ou réservez votre appel découverte gratuit.">
 
-  <!-- Message de succès (affiché par JS si ?success=true) -->
-  <div class="success-banner" id="success-banner" style="display:none;">
-    <div class="container success-inner">
-      <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
-        <polyline points="22 4 12 14.01 9 11.01"></polyline>
-      </svg>
-      <p>Merci pour votre message ! Je vous répondrai dans les plus brefs délais.</p>
-      <button class="success-close" onclick="document.getElementById('success-banner').remove()" aria-label="Fermer">✕</button>
-    </div>
-  </div>
 
   <!-- Page Header -->
   <section class="page-header">
     <div class="container">
-      <h1>Un doute, une question, besoin d'informations supplémentaires ?</h1>
+      <h1>Contacter Marlène Petit - Naturopathe micronutritionniste en ligne & à Dijon</h1>
       <p class="page-intro">
-        N'hésitez pas à me poser vos questions, j'y répondrai personnellement dans les plus brefs délais.
+        J'accompagne les femmes sportives d'endurance en présentiel au cabinet ou à distance,
+        en visio — partout dans le monde francophone.
       </p>
     </div>
   </section>
 
-  <!-- Consultation formats -->
-  <section class="section formats-section">
+  <!-- Bloc CTA principal -->
+  <section class="section cta-section">
     <div class="container">
-      <h2 class="section-title">Accompagnement</h2>
-      <div class="formats-grid">
-        <div class="format-card">
-          <div class="format-icon">
-            <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
-              <polyline points="9 22 9 12 15 12 15 22"></polyline>
-            </svg>
+      <div class="contact-cta-block">
+        <div class="contact-cta-grid">
+          <div class="contact-cta-option">
+            <p class="cta-accroche">Et si on explorait ensemble ta situation pour vérifier si une collaboration a du sens ?</p>
+            <p>Réserve directement un appel découverte — gratuit & sans engagement.</p>
+            <a
+              href="https://calendly.com/marlenepetit/appel-clarification"
+              class="btn btn-on-sage"
+              target="_blank"
+              rel="noopener">
+              Réserver un appel
+            </a>
           </div>
-          <h3>À Dijon</h3>
-          <p>au sein de mon cabinet</p>
-          <a href="#adresse" class="btn btn-on-sage">Voir l'adresse</a>
-        </div>
-        <div class="format-card">
-          <div class="format-icon">
-            <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-              <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
-              <line x1="8" y1="21" x2="16" y2="21"></line>
-              <line x1="12" y1="17" x2="12" y2="21"></line>
-            </svg>
+
+          <div class="contact-cta-option">
+            <p class="cta-accroche">Encore des questions sur l'accompagnement ou sur ce que mon approche peut t'apporter ?</p>
+            <p>Écris-moi directement — je te réponds personnellement dans les plus brefs délais.</p>
+            <a href="mailto:contact@marlenepetit.fr" class="btn btn-on-sage">
+              Contacter par écrit
+            </a>
           </div>
-          <h3>À Distance</h3>
-          <p>en visio</p>
-          <a href="#contact-form" class="btn btn-on-sage">Me contacter</a>
         </div>
+
+
       </div>
     </div>
   </section>
+
 
   <!-- Contact Info -->
   <section class="section info-section">
@@ -96,94 +86,13 @@ import Layout from '../layouts/Layout.astro';
           <a href="https://maps.google.com/?q=30+rue+René+Cassin+21000+Dijon" target="_blank" rel="noopener">30 rue René Cassin<br />21000 Dijon</a>
         </div>
       </div>
-      <div class="text-center" style="margin-top: 2rem;">
-        <a href="https://calendly.com/marlenepetit/appel-clarification" class="btn" target="_blank" rel="noopener">
-          Réserver un appel
-        </a>
-      </div>
     </div>
   </section>
 
-  <!-- Contact Form -->
-  <section class="section form-section" id="contact-form">
-    <div class="container">
-      <h2 class="section-title">Formulaire de contact</h2>
-      <form class="contact-form" action="https://formsubmit.co/contact@marlenepetit.fr" method="POST">
-        <input type="hidden" name="_subject" value="Nouveau message depuis le site" />
-        <input type="hidden" name="_captcha" value="false" />
-        <input type="hidden" name="_next" value="https://marlenepetit.fr/contact?success=true" />
-        <input type="text" name="_honey" style="display:none" />
-
-        <div class="form-row">
-          <div class="form-group">
-            <label for="nom">Nom</label>
-            <input type="text" id="nom" name="nom" required />
-          </div>
-          <div class="form-group">
-            <label for="prenom">Prénom</label>
-            <input type="text" id="prenom" name="prenom" required />
-          </div>
-        </div>
-        <div class="form-group">
-          <label for="email">Email</label>
-          <input type="email" id="email" name="email" required />
-        </div>
-        <div class="form-group">
-          <label for="message">Message</label>
-          <textarea id="message" name="message" rows="6" required></textarea>
-        </div>
-        <div class="text-center">
-          <button type="submit" class="btn btn-on-sage">Envoyer</button>
-        </div>
-      </form>
-    </div>
-  </section>
 
 </Layout>
 
 <style>
-  /* Bandeau de succès */
-  .success-banner {
-    background-color: #f0ead2;                          /* === AJUSTE : fond bandeau succès === */
-    border-bottom: 3px solid var(--color-gold);         /* === AJUSTE : bordure bas bandeau === */
-    padding: 16px 20px;                                 /* === AJUSTE : padding bandeau === */
-  }
-
-  .success-inner {
-    display: flex;
-    align-items: center;
-    gap: 12px;                                          /* === AJUSTE : espace icône → texte === */
-    max-width: 700px;
-    margin: 0 auto;
-  }
-
-  .success-inner svg {
-    color: var(--color-sage-dark, #3c571d);
-    flex-shrink: 0;
-  }
-
-  .success-inner p {
-    margin: 0;
-    font-size: 15px;                                    /* === AJUSTE : taille texte succès === */
-    color: var(--color-heading);
-    font-weight: 600;
-  }
-
-  .success-close {
-    background: none;
-    border: none;
-    font-size: 18px;                                    /* === AJUSTE : taille bouton fermer === */
-    cursor: pointer;
-    color: var(--color-text-light);
-    margin-left: auto;
-    padding: 4px 8px;
-    line-height: 1;
-    transition: var(--transition);
-  }
-
-  .success-close:hover {
-    color: var(--color-heading);
-  }
 
   /* Page Header */
   .page-header {
@@ -194,59 +103,77 @@ import Layout from '../layouts/Layout.astro';
 
   .page-header h1 {
     font-size: 1.85rem;
-    max-width: 650px;
+    max-width: 800px;
     margin: 0 auto 1rem;
   }
 
   .page-intro {
+    font-size: 20px;                                    /* === AJUSTE : taille 1er paragraphe === */
     color: var(--color-text-light);
-    max-width: 550px;
-    margin: 0 auto;
-  }
-
-  /* Formats */
-  .formats-section {
-    background-color: var(--color-sage);            /* === AJUSTE : fond vert sauge === */
-  }
-
-  .formats-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 2rem;
     max-width: 700px;
     margin: 0 auto;
   }
 
-  .format-card {
+
+
+
+
+
+  /* CTA principal */
+  .cta-section {
+    background-color: var(--color-sage);                /* === AJUSTE : fond sauge === */
+  }
+
+  .contact-cta-block {
+    max-width: 950px;                                   /* === AJUSTE : largeur max bloc CTA === */
+    margin: 0 auto;
+  }
+
+
+
+  .contact-cta-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;                                          /* === AJUSTE : espace entre les 2 options === */
+    margin-bottom: 0;                                   /* === AJUSTE : espace sous la grille === */
+  }
+
+  .contact-cta-option {
     background-color: var(--color-white);
-    padding: 2.5rem 2rem;
+    border: 1px solid var(--color-gold);                /* === AJUSTE : bordure or carte CTA === */
     border-radius: var(--border-radius);
+    padding: 32px 28px;                                 /* === AJUSTE : padding carte CTA === */
     text-align: center;
-    border: 1px solid var(--color-gold);
-    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);    /* === AJUSTE : ombre carte === */
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);        /* === AJUSTE : ombre carte CTA === */
     transition: var(--transition);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
   }
 
-  .format-card:hover {
+  .contact-cta-option:hover {
     transform: translateY(-4px);
-    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);    /* === AJUSTE : ombre hover carte === */
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);        /* === AJUSTE : ombre hover carte CTA === */
   }
 
-  .format-icon {
-    color: var(--color-gold);
-    margin-bottom: 1rem;
+
+  .cta-accroche {
+    font-size: 17px;                                    /* === AJUSTE : taille accroche carte === */
+    font-weight: 700;
+    color: var(--color-heading);
+    margin-bottom: 12px;                                /* === AJUSTE : espace accroche → texte === */
   }
 
-  .format-card h3 {
-    font-size: 1.3rem;
-    margin-bottom: 0.25rem;
-  }
-
-  .format-card p {
+  .contact-cta-option p {
+    font-size: 15px;                                    /* === AJUSTE : taille texte CTA === */
     color: var(--color-text-light);
-    margin-bottom: 1.5rem;
-    font-size: 0.95rem;
+    margin-bottom: 20px;                                /* === AJUSTE : espace texte → bouton === */
+    line-height: 1.6;
   }
+
+
+
 
   /* Info */
   .info-section {
@@ -295,78 +222,19 @@ import Layout from '../layouts/Layout.astro';
     margin-bottom: 0;
   }
 
-  /* Form */
-  .form-section {
-    background-color: var(--color-sage);            /* === AJUSTE : fond vert sauge === */
-  }
-
-  .contact-form {
-    max-width: 650px;
-    margin: 0 auto;
-  }
-
-  .form-row {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 1rem;
-  }
-
-  .form-group {
-    margin-bottom: 1.25rem;
-  }
-
-  .form-group label {
-    display: block;
-    font-size: 0.9rem;
-    font-weight: 600;
-    color: var(--color-heading);
-    margin-bottom: 0.4rem;
-  }
-
-  .form-group input,
-  .form-group textarea {
-    width: 100%;
-    padding: 0.75rem 1rem;
-    border: 1px solid var(--color-border);
-    border-radius: var(--border-radius);
-    font-family: var(--font-family);
-    font-size: 0.95rem;
-    color: var(--color-heading);
-    background-color: var(--color-white);
-    transition: var(--transition);
-  }
-
-  .form-group input:focus,
-  .form-group textarea:focus {
-    outline: none;
-    border-color: var(--color-gold);
-    box-shadow: 0 0 0 3px rgba(192, 161, 88, 0.15);
-  }
-
-  .form-group textarea {
-    resize: vertical;
-    min-height: 120px;
-  }
 
   /* Responsive */
   @media (max-width: 768px) {
-    .formats-grid {
+    .contact-cta-grid {
       grid-template-columns: 1fr;
     }
+
 
     .info-grid {
       grid-template-columns: 1fr;
       gap: 2rem;
     }
 
-    .form-row {
-      grid-template-columns: 1fr;
-    }
   }
 </style>
 
-<script>
-  if (new URLSearchParams(window.location.search).get('success') === 'true') {
-    document.getElementById('success-banner')?.style.setProperty('display', 'block');
-  }
-</script>

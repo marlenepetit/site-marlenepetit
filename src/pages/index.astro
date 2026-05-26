@@ -4,7 +4,7 @@ import { Image } from 'astro:assets';
 import heroImage from '../assets/images/marlene-petit-performance-sante-feminine.webp';
 ---
 
-<Layout title="Accueil" description="Marlène Petit - Stratège de la performance et de la santé féminine. J'aide les femmes sportives d'endurance à performer avec leur corps, pas contre lui.">
+<Layout title="Performer avec son corps, pas contre lui · Marlène Petit" description="Fatigue chronique, cycles irréguliers, récupération difficile ? Un accompagnement stratégique pour les femmes sportives d'endurance qui veulent progresser durablement.">
 
   <!-- Hero -->
   <section class="hero">
@@ -21,7 +21,7 @@ import heroImage from '../assets/images/marlene-petit-performance-sante-feminine
       <div class="hero-image">
         <Image
           src={heroImage}
-          alt="Marlène Petit, stratège de la performance et de la santé féminine pour les sportives d'endurance"
+          alt="Marlène Petit, naturopathe et micronutritionniste à Dijon, accompagne les femmes sportives d'endurance vers une performance durable"
           width={934}
           height={1293}
           loading="eager"
@@ -50,6 +50,67 @@ import heroImage from '../assets/images/marlene-petit-performance-sante-feminine
         </div>
       </div>
       <blockquote class="problem-conclusion">Le problème n'est généralement ni la motivation, ni la discipline, mais un déséquilibre physiologique sous-jacent que le corps compense en silence.</blockquote>
+    </div>
+  </section>
+
+  <!-- Problématiques courantes -->
+  <section class="section issues-section">
+    <div class="container">
+      <h2 class="section-title">Ce que vivent le plus souvent les sportives qui viennent me voir</h2>
+      <div class="issues-grid">
+        <div class="issue-card">
+          <span class="issue-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#3c571d" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="6" width="18" height="12" rx="2" ry="2"></rect><line x1="23" y1="10" x2="23" y2="14"></line><line x1="5" y1="10" x2="5" y2="14"></line><line x1="9" y1="10" x2="9" y2="14"></line></svg>
+          </span>
+          <h3>Fatigue chronique<br>Manque d'énergie</h3>
+        </div>
+        <div class="issue-card">
+          <span class="issue-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#3c571d" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M19 16.9A5 5 0 0 0 18 7h-1.26a8 8 0 1 0-11.62 9"></path><polyline points="13 11 9 17 15 17 11 23"></polyline></svg>
+          </span>
+          <h3>Stress chronique<br>Troubles du sommeil</h3>
+        </div>
+        <div class="issue-card">
+          <span class="issue-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#3c571d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 4 23 10 17 10"></polyline><polyline points="1 20 1 14 7 14"></polyline><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10"></path><path d="M20.49 15a9 9 0 0 1-14.85 3.36L1 14"></path></svg>
+          </span>
+          <h3>Cycles irréguliers<br>Syndrome prémenstruel</h3>
+        </div>
+        <div class="issue-card">
+          <span class="issue-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#3c571d" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="10" y1="15" x2="10" y2="9"></line><line x1="14" y1="15" x2="14" y2="9"></line></svg>
+          </span>
+          <h3>Récupération difficile<br>Stagnation des performances</h3>
+        </div>
+        <div class="issue-card">
+          <span class="issue-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#3c571d" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><line x1="12" y1="8" x2="12" y2="16"></line></svg>
+          </span>
+          <h3>Blessures récurrentes<br>Fragilité immunitaire</h3>
+        </div>
+        <div class="issue-card">
+          <span class="issue-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#3c571d" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c-4.97 0-7-3.58-7-7 0-2.47 1.2-4.85 3-6.5 0 2.5 2 3.5 2 3.5-0.5-3 1.5-6 4-8 0.5 2 1.5 3 3 4 1.5 1 2 3.5 2 5 0 1.5-0.5 3-1 4"></path><path d="M12 22c-1.66 0-3-1.5-3-3.5 0-1.2 0.5-2.3 1.5-3 0 1 0.8 1.5 0.8 1.5-0.2-1.2 0.6-2.5 1.7-3.2 0.2 0.8 0.6 1.2 1.2 1.6 0.6 0.4 0.8 1.4 0.8 2 0 0.6-0.2 1.2-0.4 1.6"></path></svg>
+          </span>
+          <h3>Sensation de<br>"tirer sur la corde"</h3>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Clientèle idéale -->
+  <section class="section ideal-section">
+    <div class="container">
+      <h2 class="section-title">Pour qui est mon accompagnement</h2>
+      <div class="ideal-content">
+        <p class="ideal-intro">Mon accompagnement s'adresse à des femmes sportives d'endurance qui souhaitent :</p>
+        <ul class="ideal-list">
+          <li>Mieux comprendre leur corps pour ne plus douter</li>
+          <li>Sortir de l'incertitude et des essais répétés</li>
+          <li>Avancer avec plus de clarté et de cohérence</li>
+          <li>Construire une performance durable, sans s'épuiser</li>
+        </ul>
+      </div>
     </div>
   </section>
 
@@ -86,81 +147,41 @@ import heroImage from '../assets/images/marlene-petit-performance-sante-feminine
     </div>
   </section>
 
-  <!-- Clientèle idéale -->
-  <section class="section ideal-section">
+  <!-- Témoignages -->
+  <section class="section testimonials-section">
     <div class="container">
-      <h2 class="section-title">Pour qui est mon accompagnement</h2>
-      <div class="ideal-content">
-        <p class="ideal-intro">Mon accompagnement s'adresse à des femmes sportives d'endurance qui souhaitent :</p>
-        <ul class="ideal-list">
-          <li>Mieux comprendre leur corps pour ne plus douter</li>
-          <li>Sortir de l'incertitude et des essais répétés</li>
-          <li>Avancer avec plus de clarté et de cohérence</li>
-          <li>Construire une performance durable, sans s'épuiser</li>
-        </ul>
+      <h2 class="section-title">Ce que l'accompagnement a changé pour elles</h2>
+      <div class="testimonials-carousel">
+        <button class="carousel-btn carousel-prev" aria-label="Témoignage précédent">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+        </button>
+        <div class="testimonials-viewport">
+          <div class="testimonials-track">
+            <div class="testimonial-slide">
+              <div class="testimonial-card">
+                <p class="testimonial-quote">&ldquo;</p>
+                <p class="testimonial-text">Je me sens avec beaucoup plus d'énergie et moins de stress au quotidien.</p>
+                <p class="testimonial-author"><strong>Alexandra</strong>, coureuse en reprise</p>
+              </div>
+            </div>
+            <div class="testimonial-slide">
+              <div class="testimonial-card">
+                <p class="testimonial-quote">&ldquo;</p>
+                <p class="testimonial-text">Mes problèmes digestifs se sont améliorés, moins de ballonnements — grâce à des conseils vraiment personnalisés et ciblés.</p>
+                <p class="testimonial-author"><strong>Alexandra</strong>, coureuse en reprise</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <button class="carousel-btn carousel-next" aria-label="Témoignage suivant">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+        </button>
       </div>
-    </div>
-  </section>
-
-  <!-- Problématiques courantes -->
-  <section class="section issues-section">
-    <div class="container">
-      <h2 class="section-title">Ce que j'accompagne le plus souvent</h2>
-      <div class="issues-grid">
-        <div class="issue-card">
-          <span class="issue-icon">
-            <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#3c571d" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="6" width="18" height="12" rx="2" ry="2"></rect><line x1="23" y1="10" x2="23" y2="14"></line><line x1="5" y1="10" x2="5" y2="14"></line><line x1="9" y1="10" x2="9" y2="14"></line></svg>
-          </span>
-          <h3>Baisse de vitalité<br>Fatigue persistante</h3>
-        </div>
-        <div class="issue-card">
-          <span class="issue-icon">
-            <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#3c571d" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M19 16.9A5 5 0 0 0 18 7h-1.26a8 8 0 1 0-11.62 9"></path><polyline points="13 11 9 17 15 17 11 23"></polyline></svg>
-          </span>
-          <h3>Stress chronique<br>Troubles du sommeil</h3>
-        </div>
-        <div class="issue-card">
-          <span class="issue-icon">
-            <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#3c571d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 4 23 10 17 10"></polyline><polyline points="1 20 1 14 7 14"></polyline><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10"></path><path d="M20.49 15a9 9 0 0 1-14.85 3.36L1 14"></path></svg>
-          </span>
-          <h3>Déséquilibres hormonaux<br>Cycles irréguliers</h3>
-        </div>
-        <div class="issue-card">
-          <span class="issue-icon">
-            <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#3c571d" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="10" y1="15" x2="10" y2="9"></line><line x1="14" y1="15" x2="14" y2="9"></line></svg>
-          </span>
-          <h3>Difficultés de récupération<br>Stagnation des performances</h3>
-        </div>
-        <div class="issue-card">
-          <span class="issue-icon">
-            <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#3c571d" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><line x1="12" y1="8" x2="12" y2="16"></line></svg>
-          </span>
-          <h3>Blessures récurrentes<br>Fragilité immunitaire</h3>
-        </div>
-        <div class="issue-card">
-          <span class="issue-icon">
-            <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#3c571d" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c-4.97 0-7-3.58-7-7 0-2.47 1.2-4.85 3-6.5 0 2.5 2 3.5 2 3.5-0.5-3 1.5-6 4-8 0.5 2 1.5 3 3 4 1.5 1 2 3.5 2 5 0 1.5-0.5 3-1 4"></path><path d="M12 22c-1.66 0-3-1.5-3-3.5 0-1.2 0.5-2.3 1.5-3 0 1 0.8 1.5 0.8 1.5-0.2-1.2 0.6-2.5 1.7-3.2 0.2 0.8 0.6 1.2 1.2 1.6 0.6 0.4 0.8 1.4 0.8 2 0 0.6-0.2 1.2-0.4 1.6"></path></svg>
-          </span>
-          <h3>Sensation de<br>"tirer sur la corde"</h3>
-        </div>
+      <div class="carousel-dots"></div>
+      <p class="testimonials-outro">Ensemble, nous construisons une progression réaliste, ajustée dans le temps, qui te permet de retrouver une énergie plus stable, une meilleure confiance en ton corps et une vision claire de ce qui est bon pour toi.</p>
+      <div class="testimonials-cta">
+        <a href="/contact" class="btn">Prendre contact</a>
       </div>
-    </div>
-  </section>
-
-  <!-- Comment je travaille -->
-  <section class="section method-section">
-    <div class="container">
-      <h2 class="section-title">Comment je travaille</h2>
-      <div class="method-content">
-        <p>
-          L'accompagnement s'intègre dans ta réalité, sans ajouter de contraintes.
-        </p>
-        <p>
-          L'objectif : alléger la charge mentale en clarifiant ce qui compte vraiment.
-        </p>
-      </div>
-      <blockquote class="method-conclusion">Ensemble, nous construisons une progression réaliste, ajustée dans le temps, qui te permet de retrouver une énergie plus stable, une meilleure confiance en ton corps et une vision claire de ce qui est bon pour toi.</blockquote>
-
     </div>
   </section>
 
@@ -250,6 +271,19 @@ import heroImage from '../assets/images/marlene-petit-performance-sante-feminine
           </div>
         </div>
 
+
+        <div class="faq-item">
+          <div class="faq-header">
+            <h3>L'accompagnement se déroule-t-il en présentiel ou à distance ?</h3>
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </div>
+          <div class="faq-body">
+            <div class="faq-body-inner">
+              <p>Les deux. Je reçois au cabinet à Dijon pour celles qui sont sur place ou à proximité. Pour toutes les autres, l'accompagnement se déroule entièrement à distance, en visio — avec exactement le même suivi et la même qualité d'échange.</p>
+              <p>La localisation n'est donc pas un obstacle : j'accompagne des femmes francophones partout dans le monde.</p>
+            </div>
+          </div>
+        </div>
 
         <div class="faq-item">
           <div class="faq-header">
@@ -595,35 +629,22 @@ import heroImage from '../assets/images/marlene-petit-performance-sante-feminine
     margin-top: 1px;
   }
 
-  /* Method */
-  .method-section {
-    background-color: var(--color-white);           /* === AJUSTE : fond blanc === */
-  }
-
-  .method-content {
-    max-width: 700px;
-    margin: 0 auto;
-    text-align: left;
-  }
-
-  .method-content p {
-    font-size: 1.1rem;
-    line-height: 1.8;
-  }
-
-  .method-conclusion {
-    margin-top: 2rem;
-    font-size: 16px;                                /* === AJUSTE : taille conclusion méthode === */
-    color: var(--color-heading);
-    font-style: italic;
+  /* Texte conclusion témoignages */
+  .testimonials-outro {
+    margin-top: 32px;                               /* === AJUSTE : espace au-dessus du texte === */
+    font-size: 16px;                                /* === AJUSTE : taille texte === */
+    color: var(--color-text);
+    line-height: 1.6;
     max-width: 700px;
     margin-left: auto;
     margin-right: auto;
-    line-height: 1.6;
-    padding: 1.5rem 2rem;
-    border-left: 4px solid var(--color-gold);
-    background-color: rgba(192, 161, 88, 0.08);     /* === AJUSTE : fond or très léger === */
-    border-radius: 0 var(--border-radius) var(--border-radius) 0;
+    text-align: center;
+  }
+
+  /* CTA témoignages */
+  .testimonials-cta {
+    text-align: center;
+    margin-top: 32px;                               /* === AJUSTE : espace au-dessus du bouton CTA === */
   }
 
   /* Responsive */
@@ -719,11 +740,164 @@ import heroImage from '../assets/images/marlene-petit-performance-sante-feminine
 
   }
 
+  /* Testimonials — Carrousel */
+  .testimonials-section {
+    background-color: var(--color-white);   /* === AJUSTE : fond section témoignages === */
+  }
+
+  .testimonials-carousel {
+    display: flex;
+    align-items: center;
+    gap: 16px;                              /* === AJUSTE : espace boutons/viewport === */
+  }
+
+  .testimonials-viewport {
+    overflow: hidden;
+    flex: 1;
+    padding: 20px 0;                        /* === AJUSTE : espace haut/bas pour l'ombre === */
+  }
+
+  .testimonials-track {
+    display: flex;
+    will-change: transform;
+    user-select: none;
+    transition: transform 0.35s cubic-bezier(0.4, 0, 0.2, 1); /* === AJUSTE : transition snap carrousel === */
+  }
+
+  .testimonials-track.dragging {
+    transition: none;
+  }
+
+  .testimonial-slide {
+    min-width: 100%;
+    box-sizing: border-box;
+    padding: 0 16px;                        /* === AJUSTE : espace latéral pour l'ombre === */
+  }
+
+  .testimonial-card {
+    background-color: var(--color-white);
+    padding: 32px 24px;                     /* === AJUSTE : espacement intérieur card === */
+    border-radius: var(--border-radius);
+    text-align: center;
+    border: 1px solid var(--color-gold);    /* === AJUSTE : bordure dorée comme issue-card === */
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15); /* === AJUSTE : ombre comme issue-card === */
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;                /* === centrage vertical du contenu === */
+    height: 100%;
+    box-sizing: border-box;
+  }
+
+  .testimonial-quote {
+    font-family: 'Corinthia', cursive;
+    font-size: 120px;                       /* === AJUSTE : taille guillemet décoratif === */
+    color: var(--color-gold);
+    position: absolute;
+    top: 10px;                              /* === AJUSTE : position verticale du guillemet === */
+    left: 50%;
+    transform: translateX(-50%);
+    line-height: 1;
+    margin: 0;
+    opacity: 0.9;
+  }
+
+  .testimonial-text {
+    font-style: italic;
+    font-size: 16px;                        /* === AJUSTE : taille texte témoignage === */
+    line-height: 1.6;
+    color: var(--color-text);
+    margin-bottom: 16px;                    /* === AJUSTE : espace avant auteur === */
+    text-align: center;
+    padding-top: 48px;                      /* === AJUSTE : espace au-dessus du texte pour le guillemet === */
+  }
+
+  .testimonial-author {
+    font-family: var(--font-main);
+    font-size: 14px;                        /* === AJUSTE : taille texte auteur === */
+    font-weight: 400;                       /* === AJUSTE : graisse texte auteur === */
+    color: var(--color-gold);
+    text-align: center;
+  }
+
+  .carousel-btn {
+    background: var(--color-white);
+    border: 1px solid var(--color-gold);
+    border-radius: 50%;
+    width: 44px;                            /* === AJUSTE : taille bouton nav === */
+    height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    color: var(--color-gold);
+    flex-shrink: 0;
+    transition: var(--transition);
+  }
+
+  .carousel-btn:hover {
+    background: var(--color-gold);
+    color: var(--color-white);
+  }
+
+  @media (max-width: 768px) {
+    .carousel-btn {
+      display: none;
+    }
+
+    .testimonials-carousel {
+      gap: 0;
+      margin-left: -16px;                   /* === AJUSTE : débordement gauche pour ombre === */
+      margin-right: -16px;                  /* === AJUSTE : débordement droit pour ombre === */
+    }
+
+    .testimonial-card {
+      padding: 24px;                        /* === AJUSTE MOBILE : padding card === */
+    }
+  }
+
   /* ============================================================
      FAQ ACCORDÉON — Style carte (inspiré timeline)
      ============================================================ */
 
   /* FAQ styles déplacés dans global.css */
+</style>
+
+<!-- Dots générés dynamiquement en JS → style global nécessaire -->
+<style is:global>
+  /* === Dots carrousel (global car créés en JS) === */
+  .carousel-dots {
+    display: flex;
+    justify-content: center;
+    gap: 8px;                               /* === AJUSTE : espace entre dots === */
+    margin-top: 20px;                       /* === AJUSTE : marge dots au-dessus === */
+  }
+
+  .carousel-dot {
+    -webkit-appearance: none;
+    appearance: none;
+    display: block;
+    width: 8px;                             /* === AJUSTE : taille dot === */
+    height: 8px;                            /* === AJUSTE : taille dot === */
+    min-width: 8px;
+    min-height: 8px;
+    border-radius: 50%;
+    background-color: #ccc;                 /* === AJUSTE : couleur dot inactif === */
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    transition: all 0.3s ease;
+  }
+
+  .carousel-dot.active {
+    background-color: var(--color-gold);
+  }
+
+  @media (min-width: 769px) {
+    .carousel-dots {
+      display: none;                        /* === dots masqués sur desktop === */
+    }
+  }
 </style>
 
 <script>
@@ -748,4 +922,111 @@ import heroImage from '../assets/images/marlene-petit-performance-sante-feminine
       }
     });
   });
+
+  /* --- Carrousel témoignages --- */
+  (function() {
+    var track = document.querySelector('.testimonials-track');
+    var viewport = document.querySelector('.testimonials-viewport');
+    var slides = document.querySelectorAll('.testimonial-slide');
+    var dotsContainer = document.querySelector('.carousel-dots');
+    var prevBtn = document.querySelector('.carousel-prev');
+    var nextBtn = document.querySelector('.carousel-next');
+    var current = 0;
+    var total = slides.length;
+    var autoplayDelay = 4000;               /* === AJUSTE : délai auto-play en ms === */
+    var timer;
+
+    /* --- Swipe mobile --- */
+    var startX = 0;
+    var dragDelta = 0;
+    var isDragging = false;
+
+    function isMobile() {
+      return window.innerWidth <= 768;
+    }
+
+    /* Créer les dots dynamiquement */
+    for (var i = 0; i < total; i++) {
+      var dot = document.createElement('button');
+      dot.className = 'carousel-dot' + (i === 0 ? ' active' : '');
+      dot.setAttribute('aria-label', 'Témoignage ' + (i + 1));
+      dot.dataset.index = i;
+      dotsContainer.appendChild(dot);
+    }
+    var dots = dotsContainer.querySelectorAll('.carousel-dot');
+
+    function goTo(index) {
+      /* Clamp entre 0 et total-1 */
+      if (index < 0) index = 0;
+      if (index > total - 1) index = total - 1;
+      current = index;
+      /* Réactiver la transition (désactivée pendant le drag) */
+      track.classList.remove('dragging');
+      track.style.transform = 'translateX(-' + (current * 100) + '%)';
+      dots.forEach(function(d, j) {
+        d.classList.toggle('active', j === current);
+      });
+    }
+
+    function next() { goTo(current + 1 < total ? current + 1 : 0); }
+    function prev() { goTo(current - 1 >= 0 ? current - 1 : total - 1); }
+
+    function startAutoplay() {
+      stopAutoplay();
+      timer = setInterval(next, autoplayDelay);
+    }
+
+    function stopAutoplay() {
+      clearInterval(timer);
+    }
+
+    /* Boutons desktop */
+    prevBtn.addEventListener('click', function() { prev(); startAutoplay(); });
+    nextBtn.addEventListener('click', function() { next(); startAutoplay(); });
+
+    /* Clic sur les dots */
+    dotsContainer.addEventListener('click', function(e) {
+      var dot = e.target.closest('.carousel-dot');
+      if (dot) { goTo(Number(dot.dataset.index)); startAutoplay(); }
+    });
+
+    /* Pause au survol desktop */
+    var section = document.querySelector('.testimonials-section');
+    section.addEventListener('mouseenter', stopAutoplay);
+    section.addEventListener('mouseleave', startAutoplay);
+
+    /* --- Touch events (swipe mobile) --- */
+    viewport.addEventListener('touchstart', function(e) {
+      if (!isMobile()) return;
+      stopAutoplay();
+      startX = e.touches[0].clientX;
+      isDragging = true;
+      dragDelta = 0;
+      track.classList.add('dragging');       /* Désactive la transition pour suivi instantané */
+    }, { passive: true });
+
+    viewport.addEventListener('touchmove', function(e) {
+      if (!isDragging || !isMobile()) return;
+      dragDelta = e.touches[0].clientX - startX;
+      var width = viewport.offsetWidth;
+      var offset = -(current * width) + dragDelta;
+      track.style.transform = 'translateX(' + offset + 'px)';
+    }, { passive: true });
+
+    viewport.addEventListener('touchend', function() {
+      if (!isDragging || !isMobile()) return;
+      isDragging = false;
+      if (dragDelta < -50) {
+        goTo(current + 1);
+      } else if (dragDelta > 50) {
+        goTo(current - 1);
+      } else {
+        goTo(current);                       /* Retour à la position */
+      }
+      dragDelta = 0;
+      setTimeout(startAutoplay, 2000);
+    });
+
+    startAutoplay();
+  })();
 </script>

@@ -328,7 +328,7 @@ blockquote {
 /* FAQ Responsive */
 @media (max-width: 768px) {
   .faq-accompagnement {
-    margin-top: 40px;                                  /* === AJUSTE MOBILE : marge haute FAQ === */
+    margin-top: 0;                                     /* === AJUSTE MOBILE : marge haute FAQ === */
   }
 
   .faq-header {

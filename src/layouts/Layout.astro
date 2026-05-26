@@ -18,10 +18,16 @@ const { title, description = "Stratège de la performance et de la santé fémin
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="canonical" href={new URL(Astro.url.pathname, "https://marlenepetit.fr").href} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={new URL(Astro.url.pathname, "https://marlenepetit.fr").href} />
+    <meta name="twitter:card" content="summary" />
     <meta name="description" content={description} />
     {noindex && <meta name="robots" content="noindex, nofollow" />}
     <link rel="icon" type="image/png" href="/favicon.png" />
-    <title>{title} | Marlène Petit</title>
+    <title>{title}</title>
   </head>
   <body>
     <Header />
