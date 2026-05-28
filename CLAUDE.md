@@ -4,6 +4,7 @@
 
 - **Ne pas demander d'autorisation** pour chaque écriture de fichier (pas de confirmation outil par outil).
 - **Toujours résumer les changements prévus** avant de les appliquer, et attendre la validation de Marlène avant de modifier les fichiers.
+- **Au début de chaque session**, demander à l'utilisateur si une mise à jour Mac a été effectuée récemment. Si oui, avant toute chose, supprimer les `node_modules`, relancer `npm install` et redémarrer le serveur local avec `npm run dev`.
 
 ## Règles éditoriales
 

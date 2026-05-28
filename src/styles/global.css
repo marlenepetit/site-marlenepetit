@@ -221,7 +221,7 @@ blockquote {
    =========================================== */
 
 .faq-section {
-  background-color: var(--color-sage);                 /* === AJUSTE : fond vert sauge === */
+  background-color: var(--color-white);                 /* === AJUSTE : fond blanc (temporaire, était var(--color-sage)) === */
 }
 
 .faq-section .section-title {
