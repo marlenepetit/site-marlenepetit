@@ -1,0 +1,243 @@
+---
+import { getCollection } from 'astro:content';
+import { Image } from 'astro:assets';
+import Layout from '../../layouts/Layout.astro';
+
+const allArticles = await getCollection('articles', ({ data }) => {
+  return import.meta.env.PROD ? data.draft !== true : true;
+});
+
+const articles = allArticles.sort(
+  (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf()
+);
+
+const dateFormatter = new Intl.DateTimeFormat('fr-FR', {
+  day: 'numeric',
+  month: 'long',
+  year: 'numeric',
+});
+---
+
+<Layout
+  title="Articles — performance et santé féminine | Marlène Petit"
+  description="Articles, conseils et ressources sur la performance, la nutrition et la santé hormonale des femmes sportives d'endurance par Marlène Petit."
+>
+  <!-- Page Header -->
+  <section class="page-header">
+    <div class="container">
+      <h1>Articles</h1>
+      <p class="page-intro">
+        Ressources, réflexions et conseils pour les femmes sportives d'endurance
+        qui veulent performer avec leur corps, pas contre lui.
+      </p>
+    </div>
+  </section>
+
+  <!-- Liste des articles -->
+  <section class="section articles-section">
+    <div class="container">
+      {articles.length === 0 ? (
+        <p class="empty-state">Les premiers articles arrivent très bientôt.</p>
+      ) : (
+        <ul class="articles-grid">
+          {articles.map((article) => (
+            <li class="article-card">
+              <a href={`/articles/${article.slug}`} class="article-link">
+                {article.data.image && (
+                  <div class="article-image-wrap">
+                    <Image
+                      src={article.data.image}
+                      alt={article.data.imageAlt ?? ''}
+                      widths={[400, 800]}
+                      sizes="(max-width: 768px) 100vw, 540px"
+                      class="article-image"
+                      loading="lazy"
+                    />
+                  </div>
+                )}
+                <div class="article-content-wrap">
+                  <time class="article-date" datetime={article.data.pubDate.toISOString()}>
+                    {dateFormatter.format(article.data.pubDate)}
+                  </time>
+                  <h2 class="article-title">{article.data.title}</h2>
+                  <p class="article-description">{article.data.description}</p>
+                  <span class="article-readmore">Lire l'article <span class="article-arrow">→</span></span>
+                </div>
+              </a>
+            </li>
+          ))}
+        </ul>
+      )}
+    </div>
+  </section>
+</Layout>
+
+<style>
+  /* Page header */
+  .page-header {
+    background-color: var(--color-white);
+    padding: 64px 24px 32px;                              /* === AJUSTE : padding header de page === */
+    text-align: center;
+  }
+
+  .page-header h1 {
+    color: var(--color-heading);
+    margin-bottom: 20px;                                  /* === AJUSTE : espace sous H1 === */
+  }
+
+  /* Filet or décoratif sous le titre de page */
+  .page-header h1::after {
+    content: "";
+    display: block;
+    width: 60px;                                          /* === AJUSTE : longueur du filet or === */
+    height: 3px;                                          /* === AJUSTE : épaisseur du filet or === */
+    background-color: var(--color-gold);
+    border-radius: 2px;
+    margin: 16px auto 0;                                  /* === AJUSTE : espace au-dessus du filet === */
+  }
+
+  .page-intro {
+    max-width: 700px;                                     /* === AJUSTE : largeur max intro === */
+    margin: 0 auto;
+    color: var(--color-text-light);
+    font-size: 17px;                                      /* === AJUSTE : taille intro === */
+    line-height: 1.6;
+  }
+
+  /* Liste */
+  .articles-section {
+    background-color: var(--color-sage);                  /* === AJUSTE : fond vert sauge de la section === */
+  }
+
+  .empty-state {
+    text-align: center;
+    color: var(--color-text-light);
+    font-style: italic;
+    padding: 40px 0;                                      /* === AJUSTE : padding état vide === */
+  }
+
+  .articles-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 380px));  /* === AJUSTE : largeur mini/maxi des cartes === */
+    justify-content: center;                              /* centre les cartes quand il y en a peu */
+    gap: 32px;                                            /* === AJUSTE : espace entre les cartes === */
+    list-style: none;
+    padding: 0;
+  }
+
+  .article-card {
+    background-color: var(--color-white);
+    border: 1px solid var(--color-border);                /* fin liseré clair */
+    border-radius: 14px;                                  /* === AJUSTE : arrondi des cartes === */
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(60, 60, 60, 0.05);        /* === AJUSTE : ombre des cartes === */
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+  }
+
+  .article-card:hover {
+    transform: translateY(-4px);                          /* === AJUSTE : décalage au survol === */
+    border-color: var(--color-gold-light);                /* liseré doré au survol */
+    box-shadow: 0 10px 28px rgba(60, 60, 60, 0.10);
+  }
+
+  .article-link {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    text-decoration: none;
+    color: inherit;
+  }
+
+  .article-link:hover {
+    color: inherit;
+  }
+
+  .article-image-wrap {
+    width: 100%;
+    aspect-ratio: 16 / 9;                                 /* === AJUSTE : ratio image carte === */
+    overflow: hidden;
+    background-color: var(--color-bg);
+  }
+
+  .article-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+  }
+
+  .article-card:hover .article-image {
+    transform: scale(1.04);                               /* === AJUSTE : zoom image au survol === */
+  }
+
+  .article-content-wrap {
+    padding: 28px;                                        /* === AJUSTE : padding intérieur carte === */
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+  }
+
+  .article-date {
+    font-size: 13px;                                      /* === AJUSTE : taille date === */
+    color: var(--color-gold);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 8px;                                   /* === AJUSTE : espace sous date === */
+  }
+
+  .article-title {
+    font-size: 22px;                                      /* === AJUSTE : taille titre carte === */
+    color: var(--color-heading);
+    margin-bottom: 12px;                                  /* === AJUSTE : espace sous titre === */
+    line-height: 1.3;
+    transition: color 0.3s ease;
+  }
+
+  .article-card:hover .article-title {
+    color: var(--color-gold);                             /* === AJUSTE : couleur titre au survol === */
+  }
+
+  .article-description {
+    color: var(--color-text-light);
+    font-size: 15px;                                      /* === AJUSTE : taille description === */
+    line-height: 1.6;
+    margin-bottom: 16px;                                  /* === AJUSTE : espace sous description === */
+    flex: 1;
+  }
+
+  .article-readmore {
+    color: var(--color-green-dark);
+    font-weight: 600;
+    font-size: 14px;                                      /* === AJUSTE : taille "Lire l'article" === */
+    margin-top: auto;
+  }
+
+  .article-arrow {
+    display: inline-block;
+    transition: transform 0.3s ease;
+  }
+
+  .article-card:hover .article-readmore {
+    color: var(--color-green-light);
+  }
+
+  .article-card:hover .article-arrow {
+    transform: translateX(4px);                           /* === AJUSTE : glissement flèche au survol === */
+  }
+
+  @media (max-width: 768px) {
+    .page-header {
+      padding: 40px 20px 24px;                            /* === AJUSTE MOBILE : padding header === */
+    }
+
+    .articles-grid {
+      grid-template-columns: 1fr;
+      gap: 24px;                                          /* === AJUSTE MOBILE : espace entre cartes === */
+    }
+
+    .article-title {
+      font-size: 20px;                                    /* === AJUSTE MOBILE : taille titre carte === */
+    }
+  }
+</style>
