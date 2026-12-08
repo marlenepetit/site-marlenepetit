@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/((?!maintenance\\.html$|favicon).*)",
+      "destination": "/maintenance.html",
+      "permanent": false
+    }
+  ]
+}

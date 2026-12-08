@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex" />
+  <title>Marlène Petit – Site en cours de refonte</title>
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Corinthia:wght@400;700&family=Nunito:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;                                  /* === AJUSTE : marge autour de la carte === */
+      font-family: 'Nunito', sans-serif;
+      color: #475467;
+      background-color: #9ab18b;                      /* === AJUSTE : couleur de fond (vert sauge) === */
+    }
+
+    .card {
+      width: 100%;
+      max-width: 560px;                               /* === AJUSTE : largeur maximale de la carte === */
+      padding: 56px 40px;                             /* === AJUSTE : espace intérieur de la carte === */
+      text-align: center;
+      background-color: #ffffff;
+      border-radius: 32px;                            /* === AJUSTE : arrondi de la carte === */
+      border-top: 6px solid #c0a158;                  /* === AJUSTE : liseré or en haut === */
+    }
+
+    .name {
+      font-family: 'Corinthia', cursive;
+      font-size: 64px;                                /* === AJUSTE : taille du nom === */
+      font-weight: 700;
+      line-height: 1;
+      color: #c0a158;
+      margin-bottom: 32px;                            /* === AJUSTE : espace sous le nom === */
+    }
+
+    h1 {
+      font-size: 28px;                                /* === AJUSTE : taille du titre === */
+      font-weight: 700;
+      line-height: 1.3;
+      color: #3c571d;
+      margin-bottom: 16px;                            /* === AJUSTE : espace sous le titre === */
+    }
+
+    p {
+      font-size: 18px;                                /* === AJUSTE : taille du texte === */
+      line-height: 1.6;
+    }
+
+    @media (max-width: 768px) {
+      .card { padding: 40px 24px; }                   /* === AJUSTE : espace intérieur sur mobile === */
+      .name { font-size: 52px; }                      /* === AJUSTE : taille du nom sur mobile === */
+      h1 { font-size: 24px; }                         /* === AJUSTE : taille du titre sur mobile === */
+      p { font-size: 16px; }                          /* === AJUSTE : taille du texte sur mobile === */
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="name">Marlène Petit</div>
+    <h1>Le site fait peau neuve</h1>
+    <p>Je repense actuellement mon activité et reviens bientôt.</p>
+  </main>
+</body>
+</html>
